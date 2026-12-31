@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.yusufbarut.papicorn",
+        "sha256_cert_fingerprints": ["45:EE:2D:C6:90:5F:6A:A8:F7:16:96:95:9B:B9:CD:41:40:F0:C8:99:09:68:F0:7E:E5:4D:4A:E6:F6:79:E9:7C"]
+      }
+    }]
